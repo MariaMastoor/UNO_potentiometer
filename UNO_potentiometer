@@ -1,0 +1,14 @@
+Potentiometer
+// C++ code
+//
+int ledi = 13; // ledi pinniin 3
+void setup() {
+ pinMode(ledi, OUTPUT); // asetetaan pinni 3 OUTPUT-pinniksi
+}
+void loop() {
+ int aika = analogRead(A0); // luetaan analogisen pinnin A0 jännite
+ digitalWrite(ledi, HIGH); // ledi syttyy
+ delay(aika); // viive, aika on potentiometriltä luettu jännite
+ digitalWrite(ledi, LOW); // ledi sammuu
+ delay(aika); // viive, aika on potentiometriltä luettu jännite
+}
